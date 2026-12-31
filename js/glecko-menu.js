@@ -1,4 +1,6 @@
 window.initGleckoMenu = function () {
+	if (window.__gleckoMenuBound) return;
+	window.__gleckoMenuBound = true;
 	let isMenuOpen = false;
 	let isTransitioning = false;
 	let storedScrollPosition = 0;
@@ -43,15 +45,16 @@ window.initGleckoMenu = function () {
 
 			// Remove modal classes
 			$perspective.removeClass('perspective--modalview effect-rotate-left');
+			$perspective.removeAttr('style');
+			$pageContainer.removeAttr('style');
 
 			// Force scroll position immediately
 			window.scrollTo(0, storedScrollPosition);
 			document.documentElement.scrollTop = storedScrollPosition;
 			document.body.scrollTop = storedScrollPosition;
 
-			// Wait a moment, then restore original styles
+			// Wait a moment, then finalize transition state
 			setTimeout(() => {
-				// Restore original transform styles
 				if (originalPerspectiveStyle) {
 					$perspective.attr('style', originalPerspectiveStyle);
 				} else {

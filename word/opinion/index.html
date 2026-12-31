@@ -38,13 +38,6 @@
 <!-- Preloader -->
 <div id="page-loading-blocs-notifaction" class="page-preloader"></div>
 
-<!-- Burger menu -->
-<button id="nav-toggle" type="button" class="header--nav-toggle" aria-label="Toggle navigation">
-  <span class="burger-bar"></span>
-  <span class="burger-bar"></span>
-  <span class="burger-bar"></span>
-</button>
-
 <div class="perspective effect-rotate-left">
 
     <!-- Main container -->
@@ -59,7 +52,7 @@
                             <div class="collapse navbar-collapse navbar-28121">
                                 <ul class="site-navigation nav navbar-nav ml-auto">
                                     <li class="nav-item">
-                                        <a href="../../index.html" class="nav-link">Home</a>
+                                        <a href="../../home.html" class="nav-link">Home</a>
                                     </li>
                                     <li class="nav-item">
                                         <a href="../../motion.html" class="nav-link">MOTION</a>
@@ -144,5 +137,11 @@
 <script>let activePlayer = null; const players = document.querySelectorAll('audio, video'); players.forEach(player => { player.addEventListener('play', function() { if (activePlayer && activePlayer !== this && !activePlayer.hasAttribute('autoplay')) { activePlayer.pause(); } activePlayer = this; }); });</script>
 <!-- Video / Audio Player Auto Pause JS -->
 
+
+<button id="nav-toggle" type="button" class="header--nav-toggle" aria-label="Toggle navigation">
+  <span class="burger-bar"></span>
+  <span class="burger-bar"></span>
+  <span class="burger-bar"></span>
+</button>
 </body>
 </html>

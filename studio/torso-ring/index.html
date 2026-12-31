@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="en" data-theme="light"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TORSO-RING | Glecko Studio</title><link rel="icon" type="image/png" href="/favicon.png"><meta name="description" content="Stereo spectral resonator effect built around forty-eight tuned bandpass filters that can morph continuously across harmonic and inharmonic chord maps."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('glecko-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) {}
+    })();
+  </script><link rel="stylesheet" href="/astro/index.GY469Z3r.css"></head> <body> <div id="scroll-progress" aria-hidden="true"></div>  <div class="shell"> <aside class="rail" aria-label="Device navigation"> <div class="rail-top"> <div> <a href="/studio/" class="rail-name">Glecko Studio</a> <p class="rail-role">Effect</p> <p class="rail-affil">Max for Live · gen~</p> </div> <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">Dark</button> </div> <a href="/studio/" class="rail-back">← Back to Studio</a> <nav class="rail-nav" aria-label="Device sections"> <a href="#summary" class="rail-link active" data-section="summary"> <span class="idx">01</span> <span>Overview</span> </a> <a href="#demo" class="rail-link" data-section="demo"> <span class="idx">02</span> <span>Demo Reel</span> </a> <a href="#notes" class="rail-link" data-section="notes"> <span class="idx">03</span> <span>Architecture</span> </a> </nav> <div class="rail-plate-slot"> <figure class="plate-box" data-plate-root data-initial-key="studio-torso" data-astro-cid-3sprlhei> <div class="plate-frame" data-astro-cid-3sprlhei> <canvas class="plate-canvas" aria-label="Interactive research schematic and 3D viewport" data-astro-cid-3sprlhei></canvas> </div> <figcaption class="plate-caption" data-astro-cid-3sprlhei> <span class="plate-meta" data-astro-cid-3sprlhei> <strong class="plate-code" data-astro-cid-3sprlhei>FIG. 01</strong> <span class="plate-label" data-astro-cid-3sprlhei>Discovery to flow pipeline</span> </span> <span class="plate-hint" data-astro-cid-3sprlhei></span> </figcaption> </figure>  <script type="module" src="/astro/InteractivePlate.astro_astro_type_script_index_0_lang.CvZFIdx7.js"></script> </div> <div class="rail-foot"> <div class="rail-links"> <a href="/">Overview</a> <a href="/studio/">Studio</a> <a href="https://github.com/glebo309" target="_blank" rel="noopener">GitHub</a> </div> <div class="rail-email-row"> <span>Bern, Switzerland</span> </div> </div> </aside> <main class="content"> <section id="summary" class="section" data-plate="studio-torso"> <div class="device-detail-head"> <p class="dual-kicker">Effect · Max for Live · gen~</p> <h1 class="device-detail-title">TORSO-RING</h1> <p class="display-sub" style="margin-top:16px;">Stereo spectral resonator effect built around forty-eight tuned bandpass filters that can morph continuously across harmonic and inharmonic chord maps.</p> </div>  </section> <section id="demo" class="section" data-plate="studio-torso"> <div class="section-head"> <div class="section-label"> <span class="section-num">02</span> <h2 class="section-title">Demo Reel</h2> </div> <span class="section-meta">Video slot prepared</span> </div> <div class="demo-slot"> <span class="demo-tick demo-tick--tl" aria-hidden="true"></span> <span class="demo-tick demo-tick--tr" aria-hidden="true"></span> <span class="demo-tick demo-tick--bl" aria-hidden="true"></span> <span class="demo-tick demo-tick--br" aria-hidden="true"></span> <div class="demo-slot-inner"> <span class="demo-slot-kicker">VIDEO DEMO SLOT · 16:9 MP4 / WEBM</span> <p class="demo-slot-note">Runs inside Ableton Live as a Max for Live audio effect. This slot is reserved for a short screen capture and audio demonstration.</p> </div> </div> </section> <section id="notes" class="section" data-plate="studio-torso"> <div class="section-head"> <div class="section-label"> <span class="section-num">03</span> <h2 class="section-title">Architecture &amp; Signal Notes</h2> </div> <span class="section-meta">Max for Live · gen~</span> </div> <ul class="detail-notes"> <li> <span class="idx">01</span> <span>Forty-eight tuned resonant bands split across the stereo field for lush or metallic decay</span> </li><li> <span class="idx">02</span> <span>Sidechain input and continuous morphing between chordal and percussive tuning profiles</span> </li><li> <span class="idx">03</span> <span>Modulation matrix inputs for per-band pitch offset, damping, and stereo width</span> </li> </ul> <nav class="device-pager" aria-label="Other studio devices"> <a href="/studio/maze/" class="device-pager-link"> <span class="device-cat">← Previous</span> <span class="device-pager-name">MAZE</span> </a> <a href="/studio/ram/" class="device-pager-link device-pager-link--next"> <span class="device-cat">Next →</span> <span class="device-pager-name">RAM</span> </a> </nav> </section> <footer class="page-foot"> <span>Glecko Studio · TORSO-RING</span> <span>Updated Dec 2026</span> </footer> </main> </div>  <script>
+    (function () {
+      var bar = document.getElementById('scroll-progress');
+      function updateProgress() {
+        if (!bar) return;
+        var doc = document.documentElement;
+        var max = doc.scrollHeight - window.innerHeight;
+        var pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+        bar.style.width = pct.toFixed(2) + '%';
+      }
+
+      document.addEventListener('click', function (e) {
+        var target = e.target && e.target.closest ? e.target.closest('[data-theme-toggle]') : null;
+        if (!target) return;
+        var root = document.documentElement;
+        var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try { localStorage.setItem('glecko-theme', next); } catch (err) {}
+        syncButtons();
+      });
+
+      function syncButtons() {
+        var dark = document.documentElement.dataset.theme === 'dark';
+        document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
+          btn.textContent = dark ? 'Light' : 'Dark';
+          btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+        });
+      }
+      syncButtons();
+
+      var links = Array.prototype.slice.call(document.querySelectorAll('.rail-link[data-section]'));
+      var sections = links
+        .map(function (l) {
+          return document.getElementById(l.getAttribute('data-section') || '');
+        })
+        .filter(Boolean);
+
+      var firstId = sections.length ? sections[0].id : '';
+      var firstPlate = sections.length ? (sections[0].getAttribute('data-plate') || 'overview') : 'overview';
+      var activeSectionId = firstId;
+      var currentPlateKey = firstPlate;
+
+      function emitPlate(key, source) {
+        if (!key) return;
+        currentPlateKey = key;
+        window.dispatchEvent(new CustomEvent('plate:focus', { detail: { key: key, source: source } }));
+      }
+
+      function setActive(id, forcePlate) {
+        if (!id) return;
+        activeSectionId = id;
+        links.forEach(function (l) {
+          l.classList.toggle('active', l.getAttribute('data-section') === id);
+        });
+        var el = document.getElementById(id);
+        if (el) {
+          var pk = el.getAttribute('data-plate');
+          if (pk && (forcePlate || pk !== currentPlateKey)) {
+            emitPlate(pk, 'scroll');
+          }
+        }
+      }
+
+      function syncSectionFromScroll() {
+        if (!sections.length) return;
+        var nextId = firstId;
+        if (window.scrollY >= 64) {
+          var trigger = window.innerHeight * 0.30;
+          for (var i = 0; i < sections.length; i++) {
+            var rect = sections[i].getBoundingClientRect();
+            if (rect.top <= trigger) {
+              nextId = sections[i].id;
+            }
+          }
+        }
+        if (nextId !== activeSectionId) {
+          setActive(nextId, true);
+        } else if (window.scrollY < 48 && currentPlateKey !== firstPlate) {
+          setActive(firstId, true);
+        }
+      }
+
+      function handleScroll() {
+        updateProgress();
+        syncSectionFromScroll();
+      }
+
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      window.addEventListener('resize', handleScroll, { passive: true });
+      updateProgress();
+      syncSectionFromScroll();
+
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          var secId = link.getAttribute('data-section') || '';
+          if (secId) setActive(secId, true);
+        });
+      });
+
+      var railName = document.querySelector('.rail-name');
+      if (railName) {
+        railName.addEventListener('click', function () {
+          if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+            setActive(firstId, true);
+          }
+        });
+      }
+
+      document.querySelectorAll('[data-plate-hover]').forEach(function (node) {
+        var key = node.getAttribute('data-plate-hover');
+        if (!key) return;
+        node.addEventListener('mouseenter', function () {
+          emitPlate(key, 'hover');
+        });
+        node.addEventListener('focusin', function () {
+          emitPlate(key, 'hover');
+        });
+      });
+    })();
+  </script> </body> </html>
